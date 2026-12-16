@@ -4,6 +4,14 @@
 
 **[Скачать для macOS](https://github.com/gsamat/memory-pressure/releases/latest/download/Memory-Pressure.dmg)** · macOS 13 и новее · Apple Silicon и Intel
 
+<p align="center">
+  <img src="screenshots/normal.png" width="47%" align="top" alt="Светлая тема, свободно 3,8 из 24 GB, приложения отсортированы по расходу памяти">
+  &nbsp;
+  <img src="screenshots/critical.png" width="47%" align="top" alt="Тёмная тема, критическая нагрузка, оценка 1,4 GB и красные кнопки принудительного выхода при зажатой клавише Option">
+</p>
+
+Слева память в норме. Справа красный заголовок означает критическую нагрузку, а красные крестики появляются при нажатии ⌥ Option. Данные на снимках демонстрационные.
+
 ## Установка
 
 1. Откройте скачанный DMG и перетащите Memory Pressure в Applications («Программы»).
