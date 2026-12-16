@@ -1,0 +1,8 @@
+.build/
+.DS_Store
+*.dmg
+*.zip
+.env*
+*.p8
+*.p12
+.build-release.*/
